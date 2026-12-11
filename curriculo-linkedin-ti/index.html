@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo e LinkedIn com IA para TI · Danilo Novaes</title>
+<meta name="description" content="E-book prático para quem é de tecnologia: use o ChatGPT, o Claude ou o Gemini para montar um currículo que passa na triagem e um LinkedIn que recrutadores encontram, com 30 prompts prontos e um plano de 7 dias.">
+<meta property="og:title" content="Currículo e LinkedIn com IA para quem é de TI">
+<meta property="og:description" content="30 prompts prontos para montar currículo, adaptar para cada vaga e reformar o LinkedIn, sem inventar nada.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="capa.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+/* ============ CONFIGURAÇÃO ============
+   Quando o produto estiver cadastrado na Hotmart, cole aqui o link do checkout.
+   Enquanto estiver vazio, os botões mostram "Em breve na Hotmart" e não levam a lugar nenhum. */
+window.CHECKOUT_URL = '';
+window.PRECO = 'R$ 37';
+</script>
+<style>
+/* Mesmo visual da página central e das outras páginas de e-book: azul-marinho dominante, laranja como acento, Inter. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1524);--soft:light-dark(#f3f5f8,#101d30);--ink:light-dark(#0f1c2e,#e9eef5);--mut:light-dark(#4c5a6d,#a6b2c3);
+--line:light-dark(#dfe4eb,#22324a);--card:light-dark(#ffffff,#13223a);--navy:#0f1c2e;--navy2:#16273f;--or:#ff6a33;--or2:light-dark(#d9480f,#ff8a5c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.soft{background:var(--soft)}
+.lead{font-size:18px;color:var(--mut);max-width:62ch;margin-top:14px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--or2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--or);color:#1a0d05;font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 24px -10px rgba(255,106,51,.7)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 28px -10px rgba(255,106,51,.85)}
+.btn.off{background:#5b6b82;color:#fff;box-shadow:none;cursor:default;transform:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffb38f;outline-offset:3px}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #22324a}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.brand{font-weight:800;font-size:15px;white-space:nowrap;text-decoration:none}.brand b{color:var(--or)}
+.top .btn{min-height:42px;font-size:15px;padding:0 18px}
+/* abertura */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,#000 30%,transparent)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .kick{color:#ffb38f}
+.hero h1{font-size:clamp(36px,5.6vw,60px);font-weight:800;margin-top:12px}
+.hero h1 b{color:var(--or)}
+.hero .lead{color:#c3cddb}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:28px}
+.price b{display:block;font-size:34px;font-weight:800;line-height:1}
+.price small{display:block;color:#c3cddb;font-size:14px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.chips li{font-size:13.5px;font-weight:600;border:1px solid #2a3c57;background:#ffffff08;border-radius:999px;padding:5px 12px;color:#dbe3ee}
+.cover{max-width:340px;margin-inline:auto;width:100%}
+.cover img{border-radius:6px;aspect-ratio:500/705;box-shadow:0 30px 60px -20px #000c,0 0 0 1px #ffffff14;transform:rotate(-2deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cover{max-width:240px;order:-1}}
+/* listas e cartões */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p{color:var(--mut);font-size:15.5px;margin-top:8px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--or);color:#1a0d05;font-weight:800;font-size:15px;margin-bottom:12px}
+.toc{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.toc li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.toc .n{font-size:22px;font-weight:800;color:var(--or2)}
+.toc .t{font-weight:700}
+.toc .t small{display:block;font-weight:400;color:var(--mut);font-size:15px;margin-top:2px}
+.toc .m{font-size:13px;font-weight:600;color:var(--mut);white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:30px}
+.skill{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.skill code{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--or2);display:block;margin-top:4px}
+.skill p{font-size:15px;color:var(--mut);margin-top:6px}
+.skill .num{margin:0;flex:none}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.pages figure{margin:0}
+.pages img{border-radius:6px;box-shadow:0 18px 36px -18px rgba(15,28,46,.55),0 0 0 1px var(--line);aspect-ratio:560/790;width:100%;height:auto}
+.pages figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+@media(max-width:900px){.pages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pages{grid-template-columns:minmax(0,1fr);max-width:380px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:30px}
+.two ul{margin:12px 0 0;padding-left:20px}.two li{margin:6px 0;color:var(--mut)}
+/* oferta */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;background:var(--navy);color:#fff;border-radius:22px;padding:clamp(24px,4vw,44px)}
+.offer ul{margin:16px 0 0;padding-left:20px;color:#c3cddb}.offer li{margin:6px 0}
+.offer .price small{color:#a6b2c3}
+.offer .note{font-size:14px;color:#a6b2c3;margin-top:14px}
+@media(max-width:760px){.offer{grid-template-columns:minmax(0,1fr)}}
+.soon{display:none;font-size:14px;color:#ffb38f;margin-top:10px}
+.is-soon .soon{display:block}
+/* guia completo */
+.next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.next img{width:130px;border-radius:5px;box-shadow:0 14px 28px -14px rgba(15,28,46,.6),0 0 0 1px var(--line)}
+.next a.go{display:inline-block;margin-top:14px;font-weight:700;color:var(--or2);text-decoration:none}.next a.go:hover{text-decoration:underline}
+@media(max-width:560px){.next{grid-template-columns:minmax(0,1fr)}}
+/* autor e faq */
+.author{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.avatar{width:clamp(100px,13vw,140px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--or)}
+@media(max-width:640px){.author{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{border-top:1px solid var(--line);margin-top:26px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--or2);font-weight:800;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:10px;max-width:70ch}
+footer.site{background:var(--navy);color:#a6b2c3;font-size:13.5px}
+footer.site p+p{margin-top:10px}
+footer.site a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Danilo Novaes <b>E-books</b></a>
+    <a class="btn buy" href="#oferta">Quero o e-book</a>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <p class="kick">Para quem é de TI · ChatGPT, Claude ou Gemini</p>
+      <h1>Currículo e LinkedIn com IA: seja <b>encontrado</b> pelas vagas certas.</h1>
+      <p class="lead">Use a IA para montar um currículo que sistemas e recrutadores leem bem, adaptar para cada vaga em 15 minutos e reformar o seu LinkedIn para a busca dos recrutadores. Sem frases genéricas e sem inventar nada.</p>
+      <div class="cta">
+        <a class="btn buy" href="#oferta">Quero o e-book</a>
+        <div class="price"><b class="preco">R$ 37</b><small>PDF de 72 páginas · entrega pela Hotmart</small></div>
+      </div>
+      <ul class="chips"><li>30 prompts prontos</li><li>Plano de 7 dias</li><li>Modelo de currículo</li><li>Checklists</li></ul>
+    </div>
+    <div class="cover"><img src="capa.webp" alt="Capa do e-book Currículo e LinkedIn com IA" width="500" height="705"></div>
+  </div>
+</section>
+
+<section class="band" id="problema">
+  <div class="wrap">
+    <p class="kick">O problema</p>
+    <h2>Pedir "melhora meu currículo" para a IA não funciona.</h2>
+    <p class="lead">Sem os seus fatos, a IA preenche as lacunas com frases bonitas e números que você não sabe defender na entrevista. O método do e-book inverte a ordem: primeiro a IA entrevista você e organiza a sua história, depois escreve a partir do que é verdade.</p>
+    <div class="grid3">
+      <div class="card"><span class="num">1</span><h3>Banco de fatos</h3><p>A IA faz as perguntas de um recrutador técnico e organiza tudo o que você fez, com tecnologias e resultados.</p></div>
+      <div class="card"><span class="num">2</span><h3>Currículo por vaga</h3><p>Raio-x da vaga, comparação com o seu perfil e ajuste do currículo em cerca de 15 minutos.</p></div>
+      <div class="card"><span class="num">3</span><h3>LinkedIn que aparece</h3><p>Título, Sobre, experiências e competências pensados para os filtros que os recrutadores usam.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="sumario">
+  <div class="wrap">
+    <p class="kick">O que tem dentro</p>
+    <h2>Quatro partes, 15 capítulos e um bônus</h2>
+    <ol class="toc">
+      <li><span class="n">I</span><span class="t">Antes de abrir a IA<small>Quem lê o seu currículo hoje, o que a Gupy e o LinkedIn dizem sobre a própria triagem, as regras para a IA não inventar e o seu banco de fatos.</small></span><span class="m">Cap. 1 a 3</span></li>
+      <li><span class="n">II</span><span class="t">O currículo<small>A estrutura que funciona em TI, frases com impacto, um currículo por vaga em 15 minutos, casos especiais e a revisão final.</small></span><span class="m">Cap. 4 a 8</span></li>
+      <li><span class="n">III</span><span class="t">O LinkedIn<small>Como o recrutador encontra você, o título, a seção Sobre, experiências e competências, mensagens e uma rotina de 20 minutos por semana.</small></span><span class="m">Cap. 9 a 13</span></li>
+      <li><span class="n">IV</span><span class="t">Biblioteca de prompts<small>Os 30 prompts num só lugar, incluindo seis para a fase de entrevista.</small></span><span class="m">Cap. 14 e 15</span></li>
+      <li><span class="n">+</span><span class="t">Bônus<small>Plano de 7 dias, modelo de currículo em texto e checklists de currículo, LinkedIn e candidatura.</small></span><span class="m">B1 a B3</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="casos">
+  <div class="wrap">
+    <p class="kick">Para o seu momento</p>
+    <h2>Prompts para cada situação</h2>
+    <p class="lead">Além do caminho principal, o e-book traz orientações e prompts para os casos que mais travam quem procura vaga em tecnologia.</p>
+    <div class="skills">
+      <div class="skill"><span class="num">01</span><div><h3>Primeiro estágio ou emprego</h3><p>Projetos pessoais, faculdade e freelances contados como experiência.</p></div></div>
+      <div class="skill"><span class="num">02</span><div><h3>Mudança de área para TI</h3><p>Como traduzir a experiência anterior em competências que contam na nova área.</p></div></div>
+      <div class="skill"><span class="num">03</span><div><h3>Sênior e liderança</h3><p>Mostrar escopo, decisões e impacto, em vez de uma lista de tecnologias.</p></div></div>
+      <div class="skill"><span class="num">04</span><div><h3>Vagas internacionais</h3><p>Currículo em inglês no formato que empresas de fora esperam.</p></div></div>
+      <div class="skill"><span class="num">05</span><div><h3>Mensagens que recebem resposta</h3><p>Para recrutadores, para pedir indicação e para responder propostas.</p></div></div>
+      <div class="skill"><span class="num">06</span><div><h3>Fase de entrevista</h3><p>Respostas no método STAR, "fale sobre você" e perguntas para o entrevistador.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="paginas">
+  <div class="wrap">
+    <p class="kick">Veja por dentro</p>
+    <h2>Páginas do e-book</h2>
+    <div class="pages">
+      <figure><img src="img/pagina-17.webp" alt="Página do capítulo 3 com o prompt de entrevista para montar o banco de fatos" width="560" height="790" loading="lazy"><figcaption>Capítulo 3: a IA entrevista você</figcaption></figure>
+      <figure><img src="img/pagina-27.webp" alt="Página do capítulo 5 com exemplos de antes e depois por área" width="560" height="790" loading="lazy"><figcaption>Capítulo 5: antes e depois, por área</figcaption></figure>
+      <figure><img src="img/pagina-45.webp" alt="Página do capítulo 10 com exemplos de título do LinkedIn" width="560" height="790" loading="lazy"><figcaption>Capítulo 10: o título do LinkedIn</figcaption></figure>
+      <figure><img src="img/pagina-67.webp" alt="Página do bônus com o plano de 7 dias" width="560" height="790" loading="lazy"><figcaption>Bônus: plano de 7 dias</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="para-quem">
+  <div class="wrap">
+    <h2>Para quem é</h2>
+    <div class="two">
+      <div class="card"><h3>É para você se</h3><ul>
+        <li>Trabalha ou quer trabalhar com desenvolvimento, dados, QA, infraestrutura, segurança, suporte, produto ou UX.</li>
+        <li>Manda currículos e não recebe resposta, ou nunca parou para arrumar o LinkedIn.</li>
+        <li>Quer usar IA para ganhar tempo sem colocar no currículo algo que não fez.</li>
+      </ul></div>
+      <div class="card"><h3>Não é para você se</h3><ul>
+        <li>Procura uma promessa de emprego garantido. O e-book ensina a apresentar melhor o que você já fez.</li>
+        <li>Quer um modelo bonito para preencher sem pensar. Aqui o trabalho começa pela sua história.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <p class="kick" style="color:#ffb38f">Currículo e LinkedIn com IA para TI</p>
+        <h2>Currículo, LinkedIn e entrevista no mesmo método</h2>
+        <ul>
+          <li>E-book em PDF, 72 páginas</li>
+          <li>30 prompts prontos para ChatGPT, Claude ou Gemini</li>
+          <li>Plano de 7 dias, uma hora por dia</li>
+          <li>Modelo de currículo em texto e checklists finais</li>
+        </ul>
+      </div>
+      <div>
+        <div class="price"><b class="preco">R$ 37</b><small>Pagamento e entrega pela Hotmart</small></div>
+        <div class="cta"><a class="btn buy" href="#oferta">Quero o e-book</a></div>
+        <p class="soon">Este e-book chega à Hotmart em breve.</p>
+        <p class="note">A Hotmart cuida do pagamento, da entrega do PDF e da garantia da própria plataforma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="autor">
+  <div class="wrap author">
+    <img class="avatar" src="../img/danilo.webp" alt="Foto de Danilo Novaes" width="140" height="140" loading="lazy">
+    <div>
+      <h2>Quem escreve</h2>
+      <p class="lead"><b style="color:var(--ink)">Danilo Novaes</b> é desenvolvedor full-stack e trabalha com fluxos agênticos com humano no loop: sistemas em que a IA faz o trabalho pesado e a pessoa mantém o controle das decisões que importam.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso pagar alguma ferramenta de IA?</summary><p>Não. Os prompts foram escritos para funcionar no ChatGPT, no Claude e no Gemini, inclusive nos planos gratuitos.</p></details>
+    <details><summary>Serve para quem está começando?</summary><p>Sim. Há um capítulo de casos especiais com orientações para o primeiro estágio, o primeiro emprego e a mudança de área, em que os projetos contam como experiência.</p></details>
+    <details><summary>A IA vai escrever o currículo por mim?</summary><p>Ela escreve os rascunhos, mas só a partir dos seus fatos. Todos os prompts mandam a IA não inventar números nem tecnologias e marcar o que precisa da sua confirmação.</p></details>
+    <details><summary>Funciona para vagas no exterior?</summary><p>Sim. O e-book explica as diferenças do currículo em inglês e traz um prompt para traduzir e adaptar o seu.</p></details>
+    <details><summary>Como recebo o e-book?</summary><p>A compra e a entrega são feitas pela Hotmart. Depois do pagamento, você recebe o acesso ao PDF.</p></details>
+  </div>
+</section>
+
+<footer class="site band">
+  <div class="wrap">
+    <p><a href="/">← Todos os e-books de Danilo Novaes</a></p>
+    <p>Copyright © 2026 Danilo Novaes. Todos os direitos reservados.</p>
+    <p>ChatGPT é marca da OpenAI. Claude é marca da Anthropic. Gemini é marca do Google. LinkedIn é marca da LinkedIn Corporation. Este e-book é independente e não tem afiliação, patrocínio ou aprovação dessas empresas.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var url = (window.CHECKOUT_URL || '').trim();
+  var preco = window.PRECO || '';
+  document.querySelectorAll('.preco').forEach(function (el) { if (preco) el.textContent = preco; });
+  if (url) {
+    document.querySelectorAll('a.buy').forEach(function (a) {
+      a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    });
+  } else {
+    document.body.classList.add('is-soon');
+    document.querySelectorAll('#oferta a.buy').forEach(function (a) {
+      a.textContent = 'Em breve na Hotmart';
+      a.classList.add('off');
+      a.removeAttribute('href');
+      a.setAttribute('aria-disabled', 'true');
+    });
+  }
+})();
+</script>
+</body>
+</html>

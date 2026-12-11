@@ -26,5 +26,17 @@ window.EBOOKS = [
     preco: 'R$ 37',
     selo: 'Novo',
     pagina: '/skills-ia-em-1-hora/'
+  },
+  {
+    slug: 'curriculo-linkedin-ti',
+    titulo: 'Currículo e LinkedIn com IA para TI',
+    subtitulo: 'O método prático para ser encontrado pelas vagas certas de tecnologia',
+    resumo: 'Use o ChatGPT, o Claude ou o Gemini para montar um currículo que passa na triagem, adaptar para cada vaga em 15 minutos e reformar o LinkedIn para a busca dos recrutadores, sem inventar nada.',
+    tema: 'Carreira em TI · Currículo + LinkedIn',
+    capa: 'curriculo-linkedin-ti/capa.webp',
+    fatos: ['72 páginas', '30 prompts prontos', 'Plano de 7 dias'],
+    preco: 'R$ 37',
+    selo: 'Novo',
+    pagina: '/curriculo-linkedin-ti/'
   }
 ];
