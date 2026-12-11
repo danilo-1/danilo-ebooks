@@ -14,5 +14,17 @@ window.EBOOKS = [
     precoDe: 'R$ 147',
     selo: 'Lançamento',
     pagina: 'https://skill-produtividade-ia.vercel.app'
+  },
+  {
+    slug: 'skills-ia-em-1-hora',
+    titulo: 'Skills de IA em 1 Hora',
+    subtitulo: 'O guia rápido para colocar o ChatGPT e o Claude para trabalhar do seu jeito',
+    resumo: 'Em mais ou menos uma hora, instale 5 skills prontas e escreva a sua primeira, para a tarefa que mais se repete na sua semana. Passo a passo no ChatGPT e no Claude, sem programar.',
+    tema: 'Guia rápido · ChatGPT + Claude',
+    capa: 'skills-ia-em-1-hora/capa.webp',
+    fatos: ['42 páginas', '5 skills prontas', 'Modelo para copiar'],
+    preco: 'R$ 37',
+    selo: 'Novo',
+    pagina: '/skills-ia-em-1-hora/'
   }
 ];
