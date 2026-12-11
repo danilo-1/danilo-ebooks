@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-books de Danilo Novaes</title>
+<meta name="description" content="E-books práticos de Danilo Novaes sobre IA e produtividade, com guias para usar o ChatGPT e o Claude no trabalho do dia a dia.">
+<meta property="og:title" content="E-books de Danilo Novaes">
+<meta property="og:description" content="E-books práticos sobre IA e produtividade, com guias para usar o ChatGPT e o Claude no trabalho do dia a dia.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Mesmo visual da página de venda do guia: azul-marinho dominante, laranja como acento, Inter. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1524);--soft:light-dark(#f3f5f8,#101d30);--ink:light-dark(#0f1c2e,#e9eef5);--mut:light-dark(#4c5a6d,#a6b2c3);
+--line:light-dark(#dfe4eb,#22324a);--card:light-dark(#ffffff,#13223a);--navy:#0f1c2e;--navy2:#16273f;--or:#ff6a33;--or2:light-dark(#d9480f,#ff8a5c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+h3{font-size:22px;font-weight:800;letter-spacing:-.015em}
+p{margin:0}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.soft{background:var(--soft)}
+.lead{font-size:18px;color:var(--mut);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;background:var(--or);color:#1a0d05;font-weight:800;font-size:16.5px;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 24px -10px rgba(255,106,51,.7)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 28px -10px rgba(255,106,51,.85)}
+a:focus-visible{outline:3px solid #ffb38f;outline-offset:3px}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #22324a}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);max-width:none}
+.brand{font-weight:800;font-size:15px;white-space:nowrap;text-decoration:none}.brand b{color:var(--or)}
+.nav{display:flex;gap:22px;font-size:14px;color:#c3cddb}.nav a{text-decoration:none}.nav a:hover{color:#fff}
+/* abertura */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,#000 30%,transparent)}
+.hero .wrap{position:relative}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffb38f}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;margin-top:14px;max-width:18ch}
+.hero h1 b{color:var(--or)}
+.hero .lead{color:#c3cddb}
+.count{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font-size:14px;color:#c3cddb;border:1px solid #2a3c57;border-radius:999px;padding:6px 14px 6px 8px;background:#ffffff08}
+.count b{background:var(--or);color:#1a0d05;border-radius:999px;min-width:26px;height:26px;display:inline-grid;place-items:center;font-size:13px}
+/* catálogo */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
+.head p{color:var(--mut);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:22px;margin-top:34px}
+.book{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;align-items:start}
+.book .cv{position:relative;display:block;border-radius:6px}
+.book .cv img{border-radius:6px;aspect-ratio:500/705;object-fit:cover;background:var(--soft);box-shadow:0 18px 36px -18px rgba(15,28,46,.6),0 0 0 1px var(--line);transition:transform .2s}
+.book .cv:hover img{transform:translateY(-3px) rotate(-1deg)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--or2);letter-spacing:.02em}
+.book h3{margin-top:6px}
+.book h3 a{text-decoration:none}.book h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.sub{font-size:15px;font-weight:600;color:var(--ink);margin-top:6px}
+.res{font-size:15px;color:var(--mut);margin-top:10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.facts li{font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:4px 10px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:20px;padding-top:18px;border-top:1px dashed var(--line)}
+.pr b{display:block;font-size:26px;font-weight:800;line-height:1}
+.pr small{display:block;font-size:13px;color:var(--mut);margin-top:4px}
+.pr s{opacity:.8}
+.selo{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;background:var(--or);color:#1a0d05;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:3px}
+.book .btn{margin-left:auto}
+@media(max-width:560px){.book{grid-template-columns:minmax(0,1fr)}.book .cv{max-width:220px}.book .btn{margin-left:0;width:100%}}
+.soon{margin-top:22px;font-size:15px;color:var(--mut)}
+/* autor */
+.author{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.avatar{width:clamp(110px,14vw,160px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--or)}
+.li{display:inline-block;margin-top:18px;font-weight:700;color:var(--or2);text-decoration:none}.li:hover{text-decoration:underline}
+@media(max-width:640px){.author{grid-template-columns:minmax(0,1fr)}}
+footer.site{background:var(--navy);color:#a6b2c3;font-size:13.5px}
+footer.site p+p{margin-top:10px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.book .cv img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Danilo Novaes <b>E-books</b></a>
+    <nav class="nav" aria-label="Seções"><a href="#ebooks">E-books</a><a href="#autor">Sobre</a></nav>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <p class="kick">E-books de IA e produtividade</p>
+    <h1>Guias práticos para a IA trabalhar <b>do seu jeito</b>.</h1>
+    <p class="lead">E-books diretos ao ponto sobre ChatGPT, Claude e produtividade no trabalho, escritos por quem usa IA todos os dias para entregar mais com menos esforço.</p>
+    <p class="count"><b id="n">1</b><span id="nlabel">e-book disponível</span></p>
+  </div>
+</section>
+
+<section class="band" id="ebooks">
+  <div class="wrap">
+    <div class="head">
+      <h2>E-books</h2>
+      <p>Pagamento e entrega pela Hotmart, com garantia da própria plataforma.</p>
+    </div>
+    <div class="grid" id="grid">
+      <noscript><p><a href="https://skill-produtividade-ia.vercel.app">Skills de Produtividade com IA</a></p></noscript>
+    </div>
+    <p class="soon">Novos e-books chegam aqui conforme forem lançados.</p>
+  </div>
+</section>
+
+<section class="band soft" id="autor">
+  <div class="wrap author">
+    <img class="avatar" src="img/danilo.webp" alt="Foto de Danilo Novaes" width="160" height="160">
+    <div>
+      <h2>Quem escreve</h2>
+      <p class="lead"><b style="color:var(--ink)">Danilo Novaes</b> é desenvolvedor full-stack e trabalha com fluxos agênticos com humano no loop: sistemas em que a IA faz o trabalho pesado e a pessoa mantém o controle das decisões que importam.</p>
+      <p class="lead">Os e-books reúnem o que ele aplica no dia a dia: instruções, skills e automações testadas em trabalho de verdade, explicadas passo a passo.</p>
+      <a class="li" href="https://www.linkedin.com/in/danilo-novaes-s/" target="_blank" rel="noopener">Ver o perfil do Danilo no LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site band">
+  <div class="wrap">
+    <p>Copyright © 2026 Danilo Novaes. Todos os direitos reservados.</p>
+    <p>ChatGPT é marca da OpenAI. Claude é marca da Anthropic. Os e-books são independentes e não têm afiliação, patrocínio ou aprovação da OpenAI nem da Anthropic.</p>
+  </div>
+</footer>
+
+<script src="ebooks.js"></script>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list = window.EBOOKS || [];
+const grid = document.getElementById('grid');
+grid.innerHTML = list.map(e => {
+  const link = esc(e.pagina);
+  return `<article class="book" id="${esc(e.slug)}">
+    <a class="cv" href="${link}" target="_blank" rel="noopener" aria-label="Ver ${esc(e.titulo)}">
+      <img src="${esc(e.capa)}" alt="Capa do e-book ${esc(e.titulo)}" width="500" height="705" loading="lazy"></a>
+    <div>
+      <span class="tag">${esc(e.tema)}</span>
+      <h3><a href="${link}" target="_blank" rel="noopener">${esc(e.titulo)}</a></h3>
+      <p class="sub">${esc(e.subtitulo)}</p>
+      <p class="res">${esc(e.resumo)}</p>
+      <ul class="facts">${(e.fatos || []).map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+      <div class="buy">
+        <div class="pr"><b>${esc(e.preco)}${e.selo ? `<span class="selo">${esc(e.selo)}</span>` : ''}</b>
+          ${e.precoDe ? `<small>de <s>${esc(e.precoDe)}</s> por ${esc(e.preco)}</small>` : ''}</div>
+        <a class="btn" href="${link}" target="_blank" rel="noopener">Ver o e-book</a>
+      </div>
+    </div>
+  </article>`;
+}).join('');
+document.getElementById('n').textContent = list.length;
+document.getElementById('nlabel').textContent = list.length === 1 ? 'e-book disponível' : 'e-books disponíveis';
+</script>
+</body>
+</html>
