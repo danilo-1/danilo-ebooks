@@ -35,7 +35,7 @@ window.EBOOKS = [
     tema: 'Carreira em TI · Currículo + LinkedIn',
     capa: 'curriculo-linkedin-ti/capa.webp',
     fatos: ['72 páginas', '30 prompts prontos', 'Plano de 7 dias'],
-    preco: 'R$ 37',
+    preco: 'R$ 47',
     selo: 'Novo',
     pagina: '/curriculo-linkedin-ti/'
   }
