@@ -38,5 +38,17 @@ window.EBOOKS = [
     preco: 'R$ 47',
     selo: 'Novo',
     pagina: '/curriculo-linkedin-ti/'
+  },
+  {
+    slug: 'entrevista-vaga-dev',
+    titulo: 'Entrevista Técnica e Primeira Vaga Dev com IA',
+    subtitulo: 'Do currículo à proposta, com a IA de mentora',
+    resumo: 'Um roteiro de 30 dias para estudar o que as vagas júnior pedem, treinar cada etapa do processo e simular entrevistas técnicas com o ChatGPT, o Claude ou o Gemini, usando a IA para treinar e não para trapacear.',
+    tema: 'Carreira dev · Primeira vaga',
+    capa: 'entrevista-vaga-dev/capa.webp',
+    fatos: ['115 páginas', '10 simulações', '50 prompts prontos'],
+    preco: 'R$ 47',
+    selo: 'Novo',
+    pagina: '/entrevista-vaga-dev/'
   }
 ];

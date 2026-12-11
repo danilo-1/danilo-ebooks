@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrevista Técnica e Primeira Vaga Dev com IA · Danilo Novaes</title>
+<meta name="description" content="E-book prático para quem busca a primeira vaga em desenvolvimento: use o ChatGPT, o Claude ou o Gemini como mentora para estudar, treinar e simular entrevistas técnicas, com roteiro de 30 dias, 10 simulações e 50 prompts prontos.">
+<meta property="og:title" content="Entrevista Técnica e Primeira Vaga Dev com IA">
+<meta property="og:description" content="Roteiro de 30 dias, 10 simulações de entrevista e 50 prompts para chegar preparado à primeira vaga dev, usando a IA para treinar e não para trapacear.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="capa.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+/* ============ CONFIGURAÇÃO ============
+   Quando o produto estiver cadastrado na Hotmart, cole aqui o link do checkout.
+   Enquanto estiver vazio, os botões mostram "Em breve na Hotmart" e não levam a lugar nenhum. */
+window.CHECKOUT_URL = '';
+window.PRECO = 'R$ 47';
+</script>
+<style>
+/* Mesmo visual da página central e das outras páginas de e-book: azul-marinho dominante, laranja como acento, Inter. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1524);--soft:light-dark(#f3f5f8,#101d30);--ink:light-dark(#0f1c2e,#e9eef5);--mut:light-dark(#4c5a6d,#a6b2c3);
+--line:light-dark(#dfe4eb,#22324a);--card:light-dark(#ffffff,#13223a);--navy:#0f1c2e;--navy2:#16273f;--or:#ff6a33;--or2:light-dark(#d9480f,#ff8a5c)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+.soft{background:var(--soft)}
+.lead{font-size:18px;color:var(--mut);max-width:62ch;margin-top:14px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--or2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--or);color:#1a0d05;font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 24px -10px rgba(255,106,51,.7)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 28px -10px rgba(255,106,51,.85)}
+.btn.off{background:#5b6b82;color:#fff;box-shadow:none;cursor:default;transform:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffb38f;outline-offset:3px}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #22324a}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.brand{font-weight:800;font-size:15px;white-space:nowrap;text-decoration:none}.brand b{color:var(--or)}
+.top .btn{min-height:42px;font-size:15px;padding:0 18px}
+/* abertura */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(to bottom,#000 30%,transparent)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .kick{color:#ffb38f}
+.hero h1{font-size:clamp(36px,5.6vw,60px);font-weight:800;margin-top:12px}
+.hero h1 b{color:var(--or)}
+.hero .lead{color:#c3cddb}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:28px}
+.price b{display:block;font-size:34px;font-weight:800;line-height:1}
+.price small{display:block;color:#c3cddb;font-size:14px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.chips li{font-size:13.5px;font-weight:600;border:1px solid #2a3c57;background:#ffffff08;border-radius:999px;padding:5px 12px;color:#dbe3ee}
+.cover{max-width:340px;margin-inline:auto;width:100%}
+.cover img{border-radius:6px;aspect-ratio:500/705;box-shadow:0 30px 60px -20px #000c,0 0 0 1px #ffffff14;transform:rotate(-2deg)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cover{max-width:240px;order:-1}}
+/* listas e cartões */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p{color:var(--mut);font-size:15.5px;margin-top:8px}
+.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--or);color:#1a0d05;font-weight:800;font-size:15px;margin-bottom:12px}
+.toc{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.toc li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.toc .n{font-size:22px;font-weight:800;color:var(--or2)}
+.toc .t{font-weight:700}
+.toc .t small{display:block;font-weight:400;color:var(--mut);font-size:15px;margin-top:2px}
+.toc .m{font-size:13px;font-weight:600;color:var(--mut);white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:30px}
+.skill{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.skill code{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--or2);display:block;margin-top:4px}
+.skill p{font-size:15px;color:var(--mut);margin-top:6px}
+.skill .num{margin:0;flex:none}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.pages figure{margin:0}
+.pages img{border-radius:6px;box-shadow:0 18px 36px -18px rgba(15,28,46,.55),0 0 0 1px var(--line);aspect-ratio:560/790;width:100%;height:auto}
+.pages figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+@media(max-width:900px){.pages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pages{grid-template-columns:minmax(0,1fr);max-width:380px}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:30px}
+.two ul{margin:12px 0 0;padding-left:20px}.two li{margin:6px 0;color:var(--mut)}
+/* oferta */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;background:var(--navy);color:#fff;border-radius:22px;padding:clamp(24px,4vw,44px)}
+.offer ul{margin:16px 0 0;padding-left:20px;color:#c3cddb}.offer li{margin:6px 0}
+.offer .price small{color:#a6b2c3}
+.offer .note{font-size:14px;color:#a6b2c3;margin-top:14px}
+@media(max-width:760px){.offer{grid-template-columns:minmax(0,1fr)}}
+.soon{display:none;font-size:14px;color:#ffb38f;margin-top:10px}
+.is-soon .soon{display:block}
+/* guia completo */
+.next{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.next img{width:130px;border-radius:5px;box-shadow:0 14px 28px -14px rgba(15,28,46,.6),0 0 0 1px var(--line)}
+.next a.go{display:inline-block;margin-top:14px;font-weight:700;color:var(--or2);text-decoration:none}.next a.go:hover{text-decoration:underline}
+@media(max-width:560px){.next{grid-template-columns:minmax(0,1fr)}}
+/* autor e faq */
+.author{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.avatar{width:clamp(100px,13vw,140px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--or)}
+@media(max-width:640px){.author{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{border-top:1px solid var(--line);margin-top:26px}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--or2);font-weight:800;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:10px;max-width:70ch}
+footer.site{background:var(--navy);color:#a6b2c3;font-size:13.5px}
+footer.site p+p{margin-top:10px}
+footer.site a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Danilo Novaes <b>E-books</b></a>
+    <a class="btn buy" href="#oferta">Quero o e-book</a>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <p class="kick">Primeira vaga em desenvolvimento · ChatGPT, Claude ou Gemini</p>
+      <h1>Chegue à entrevista técnica <b>preparado</b>, com a IA como mentora.</h1>
+      <p class="lead">Um roteiro de 30 dias para estudar o que as vagas júnior pedem, treinar cada etapa do processo e simular entrevistas com feedback, do RH à proposta. A IA treina você. Quem responde na entrevista é você.</p>
+      <div class="cta">
+        <a class="btn buy" href="#oferta">Quero o e-book</a>
+        <div class="price"><b class="preco">R$ 47</b><small>PDF de 115 páginas · entrega pela Hotmart</small></div>
+      </div>
+      <ul class="chips"><li>Roteiro de 30 dias</li><li>10 simulações</li><li>50 prompts prontos</li><li>60 perguntas de entrevista</li></ul>
+    </div>
+    <div class="cover"><img src="capa.webp" alt="Capa do e-book Entrevista Técnica e Primeira Vaga Dev com IA" width="500" height="705"></div>
+  </div>
+</section>
+
+<section class="band" id="problema">
+  <div class="wrap">
+    <p class="kick">O problema</p>
+    <h2>Estudar sem direção e chegar à entrevista sem nunca ter treinado.</h2>
+    <p class="lead">Quem busca a primeira vaga costuma estudar um pouco de tudo, mandar muitos currículos e encarar a entrevista técnica pela primeira vez quando ela já vale a vaga. E pedir à IA que resolva os exercícios só adia o problema. O método do e-book usa a IA do jeito certo: como mentora que dá dicas, faz perguntas e avalia as suas respostas.</p>
+    <div class="grid3">
+      <div class="card"><span class="num">1</span><h3>Diagnóstico e roteiro</h3><p>Descubra onde você está na sua trilha e siga 30 dias de estudo com foco no que as vagas júnior pedem.</p></div>
+      <div class="card"><span class="num">2</span><h3>Treino de cada etapa</h3><p>Histórias no método STAR, fundamentos, algoritmos com dicas em níveis, teste para casa e leitura de código, inclusive o da IA.</p></div>
+      <div class="card"><span class="num">3</span><h3>Simulações com feedback</h3><p>Dez entrevistas simuladas com roteiro, critérios de 0 a 3 e um registro para ver a sua evolução.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="sumario">
+  <div class="wrap">
+    <p class="kick">O que tem dentro</p>
+    <h2>Seis partes, 21 capítulos e quatro bônus</h2>
+    <ol class="toc">
+      <li><span class="n">I</span><span class="t">Entenda o jogo<small>O mercado júnior em 2026, cada etapa do processo seletivo e a linha entre se preparar com IA e trapacear.</small></span><span class="m">Cap. 1 a 3</span></li>
+      <li><span class="n">II</span><span class="t">Monte a base<small>Uma mentora de IA configurada para a sua trilha, o diagnóstico de onde você está e o roteiro de 30 dias.</small></span><span class="m">Cap. 4 a 6</span></li>
+      <li><span class="n">III</span><span class="t">Seja chamado<small>Currículo que passa pela triagem, portfólio e GitHub que provam o que você sabe e como ler uma vaga.</small></span><span class="m">Cap. 7 a 9</span></li>
+      <li><span class="n">IV</span><span class="t">Treine cada etapa<small>RH e comportamental, fundamentos, algoritmos e live coding, teste para casa, revisão de código e arquitetura para júnior.</small></span><span class="m">Cap. 10 a 15</span></li>
+      <li><span class="n">V</span><span class="t">Simule<small>Como montar uma simulação que treina de verdade, as 10 simulações e o treino por voz.</small></span><span class="m">Cap. 16 e 17</span></li>
+      <li><span class="n">VI</span><span class="t">Depois da entrevista<small>Candidaturas organizadas, follow-up e feedback, como comparar propostas CLT, PJ e estágio, e os primeiros 90 dias.</small></span><span class="m">Cap. 18 a 21</span></li>
+      <li><span class="n">+</span><span class="t">Bônus<small>Banco de 60 perguntas, biblioteca com os 50 prompts, checklists e modelos de mensagem.</small></span><span class="m">B1 a B4</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="simulacoes">
+  <div class="wrap">
+    <p class="kick">Parte V</p>
+    <h2>Dez simulações, da triagem à maratona</h2>
+    <p class="lead">Cada simulação traz o prompt pronto, o que ela treina e os critérios para a IA avaliar você de 0 a 3. Funciona no ChatGPT, no Claude ou no Gemini, por texto ou por voz.</p>
+    <div class="skills">
+      <div class="skill"><span class="num">01</span><div><h3>Conversa com RH</h3><p>Motivação, expectativas e as suas perguntas para a empresa.</p></div></div>
+      <div class="skill"><span class="num">02</span><div><h3>Comportamental</h3><p>Histórias no método STAR, com perguntas de aprofundamento.</p></div></div>
+      <div class="skill"><span class="num">03</span><div><h3>Técnica conceitual</h3><p>Fundamentos da sua trilha, explicados com clareza.</p></div></div>
+      <div class="skill"><span class="num">04</span><div><h3>Live coding</h3><p>Problema com tempo marcado, pensando em voz alta.</p></div></div>
+      <div class="skill"><span class="num">05</span><div><h3>Rodada com IA liberada</h3><p>Ler código existente, pedir ajuda com critério e validar a resposta.</p></div></div>
+      <div class="skill"><span class="num">06</span><div><h3>Defesa do teste técnico</h3><p>Explicar decisões, limites e o que faria diferente.</p></div></div>
+      <div class="skill"><span class="num">07</span><div><h3>Revisão de pull request</h3><p>Achar problemas e comentar de forma útil e educada.</p></div></div>
+      <div class="skill"><span class="num">08</span><div><h3>Conversa com o gestor</h3><p>Cultura, trabalho em equipe e como você aprende.</p></div></div>
+      <div class="skill"><span class="num">09</span><div><h3>Entrevista em inglês</h3><p>Apresentação e perguntas técnicas simples em inglês.</p></div></div>
+      <div class="skill"><span class="num">10</span><div><h3>Maratona</h3><p>O processo inteiro em sequência, como na reta final.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="paginas">
+  <div class="wrap">
+    <p class="kick">Veja por dentro</p>
+    <h2>Páginas do e-book</h2>
+    <div class="pages">
+      <figure><img src="img/pagina-29.webp" alt="Página do capítulo 6 com a semana típica do roteiro de 30 dias" width="560" height="790" loading="lazy"><figcaption>Capítulo 6: o roteiro de 30 dias</figcaption></figure>
+      <figure><img src="img/pagina-60.webp" alt="Página do capítulo 14 com o método para ler código desconhecido" width="560" height="790" loading="lazy"><figcaption>Capítulo 14: ler e revisar código, inclusive o da IA</figcaption></figure>
+      <figure><img src="img/pagina-79.webp" alt="Página da simulação 5, rodada de entrevista com IA liberada, com o prompt pronto" width="560" height="790" loading="lazy"><figcaption>Simulação 05: rodada com IA liberada</figcaption></figure>
+      <figure><img src="img/pagina-102.webp" alt="Página do bônus com o banco de 60 perguntas de entrevista" width="560" height="790" loading="lazy"><figcaption>Bônus: banco de 60 perguntas</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="para-quem">
+  <div class="wrap">
+    <h2>Para quem é</h2>
+    <div class="two">
+      <div class="card"><h3>É para você se</h3><ul>
+        <li>Busca o primeiro estágio ou o primeiro emprego em desenvolvimento, vindo de faculdade, curso, bootcamp ou mudança de área.</li>
+        <li>Estuda, mas não sabe se está estudando o que as vagas pedem.</li>
+        <li>Trava nas entrevistas técnicas ou nunca fez uma e quer treinar antes de valer.</li>
+      </ul></div>
+      <div class="card"><h3>Não é para você se</h3><ul>
+        <li>Procura uma promessa de emprego garantido. O e-book organiza a sua preparação, e o resultado depende do seu treino.</li>
+        <li>Quer usar a IA para responder por você durante a entrevista. Aqui ela serve para treinar, e o livro explica por que o atalho custa caro.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <p class="kick" style="color:#ffb38f">Entrevista Técnica e Primeira Vaga Dev com IA</p>
+        <h2>Do currículo à proposta, com a IA de mentora</h2>
+        <ul>
+          <li>E-book em PDF, 115 páginas</li>
+          <li>Roteiro de estudos de 30 dias</li>
+          <li>10 simulações de entrevista com critérios de avaliação</li>
+          <li>50 prompts prontos para ChatGPT, Claude ou Gemini</li>
+          <li>Banco de 60 perguntas, checklists e modelos de mensagem</li>
+        </ul>
+      </div>
+      <div>
+        <div class="price"><b class="preco">R$ 47</b><small>Pagamento e entrega pela Hotmart</small></div>
+        <div class="cta"><a class="btn buy" href="#oferta">Quero o e-book</a></div>
+        <p class="soon">Este e-book chega à Hotmart em breve.</p>
+        <p class="note">A Hotmart cuida do pagamento, da entrega do PDF e da garantia da própria plataforma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="junto">
+  <div class="wrap">
+    <p class="kick">Para combinar</p>
+    <h2>Ainda não está sendo chamado para entrevistas?</h2>
+    <div class="next">
+      <img src="../curriculo-linkedin-ti/capa.webp" alt="Capa do e-book Currículo e LinkedIn com IA para TI" width="130" height="183" loading="lazy">
+      <div>
+        <h3>Currículo e LinkedIn com IA para TI</h3>
+        <p class="lead" style="margin-top:8px">O e-book que aprofunda a parte de ser encontrado: currículo por vaga, LinkedIn para a busca dos recrutadores e 30 prompts.</p>
+        <a class="go" href="/curriculo-linkedin-ti/">Conhecer o e-book →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="autor">
+  <div class="wrap author">
+    <img class="avatar" src="../img/danilo.webp" alt="Foto de Danilo Novaes" width="140" height="140" loading="lazy">
+    <div>
+      <h2>Quem escreve</h2>
+      <p class="lead"><b style="color:var(--ink)">Danilo Novaes</b> é desenvolvedor full-stack e trabalha com fluxos agênticos com humano no loop: sistemas em que a IA faz o trabalho pesado e a pessoa mantém o controle das decisões que importam.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso pagar alguma ferramenta de IA?</summary><p>Não. Os prompts foram escritos para funcionar no ChatGPT, no Claude e no Gemini, inclusive nos planos gratuitos.</p></details>
+    <details><summary>Serve para qual linguagem ou área?</summary><p>Para desenvolvimento em geral: front-end, back-end, full-stack, mobile e dados. O diagnóstico traz uma matriz de temas por trilha, e os prompts pedem que você informe a sua linguagem.</p></details>
+    <details><summary>Usar IA para se preparar não é trapaça?</summary><p>Treinar com IA é preparação. Usar IA escondida durante a entrevista, quando a empresa não permite, é trapaça. O capítulo 3 explica a diferença, e a simulação 05 treina a rodada em que a empresa libera o uso de IA.</p></details>
+    <details><summary>Quanto tempo por dia preciso?</summary><p>O roteiro supõe de 1h30 a 2h por dia, seis dias por semana. Com menos tempo, dá para esticar para 45 ou 60 dias mantendo a ordem.</p></details>
+    <details><summary>Como recebo o e-book?</summary><p>A compra e a entrega são feitas pela Hotmart. Depois do pagamento, você recebe o acesso ao PDF.</p></details>
+  </div>
+</section>
+
+<footer class="site band">
+  <div class="wrap">
+    <p><a href="/">← Todos os e-books de Danilo Novaes</a></p>
+    <p>Copyright © 2026 Danilo Novaes. Todos os direitos reservados.</p>
+    <p>ChatGPT é marca da OpenAI. Claude é marca da Anthropic. Gemini é marca do Google. GitHub é marca da GitHub, Inc. Este e-book é independente e não tem afiliação, patrocínio ou aprovação dessas empresas.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var url = (window.CHECKOUT_URL || '').trim();
+  var preco = window.PRECO || '';
+  document.querySelectorAll('.preco').forEach(function (el) { if (preco) el.textContent = preco; });
+  if (url) {
+    document.querySelectorAll('a.buy').forEach(function (a) {
+      a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    });
+  } else {
+    document.body.classList.add('is-soon');
+    document.querySelectorAll('#oferta a.buy').forEach(function (a) {
+      a.textContent = 'Em breve na Hotmart';
+      a.classList.add('off');
+      a.removeAttribute('href');
+      a.setAttribute('aria-disabled', 'true');
+    });
+  }
+})();
+</script>
+</body>
+</html>
